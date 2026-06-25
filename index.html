@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drops.ai Hair Salon • Premium Hair Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #c026d3;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+    <!-- NAV -->
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 bg-gradient-to-br from-pink-500 to-purple-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold">D</div>
+                <div>
+                    <span class="text-2xl font-semibold tracking-tight heading-font">drops.ai</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#" class="nav-link text-zinc-600 hover:text-zinc-900">Services</a>
+                <a href="#" class="nav-link text-zinc-600 hover:text-zinc-900">Stylists</a>
+                <a href="#" class="nav-link text-zinc-600 hover:text-zinc-900">Gallery</a>
+                <a href="#" class="nav-link text-zinc-600 hover:text-zinc-900">About</a>
+            </div>
+            
+            <div class="flex items-center gap-x-4">
+                <a href="#" 
+                   class="px-6 py-2.5 text-sm font-semibold border border-zinc-900 hover:bg-zinc-900 hover:text-white rounded-2xl transition-all">
+                    Book Now
+                </a>
+                <button onclick="toggleMobileMenu()" 
+                        class="md:hidden w-10 h-10 flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-x-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-3xl mb-6">
+                <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                <span class="text-sm font-medium tracking-widest">NOW OPEN IN DOWNTOWN</span>
+            </div>
+            
+            <h1 class="heading-font text-6xl md:text-7xl font-bold leading-none mb-6 tracking-tighter">
+                Your Hair.<br>Our Art.
+            </h1>
+            
+            <p class="max-w-md mx-auto text-lg md:text-xl text-white/90 mb-10">
+                Premium hair salon powered by creativity and care. 
+                Expert stylists, luxury products, and unforgettable experiences.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" 
+                   class="px-10 py-4 bg-white text-zinc-900 font-semibold text-lg rounded-3xl hover:bg-amber-200 transition-all flex items-center justify-center gap-x-3 group">
+                    Book Appointment
+                    <i class="fa-solid fa-arrow-right group-active:translate-x-1 transition"></i>
+                </a>
+                <a href="#" 
+                   class="px-8 py-4 border-2 border-white font-medium rounded-3xl hover:bg-white/10 transition-all">
+                    View Our Work
+                </a>
+            </div>
+            
+            <div class="mt-16 flex items-center justify-center gap-x-8 text-sm">
+                <div class="flex items-center gap-x-2">
+                    <i class="fa-solid fa-star text-amber-400"></i>
+                    <span>4.98 (243 reviews)</span>
+                </div>
+                <div class="h-4 w-px bg-white/40"></div>
+                <div>Est. 2024 • AI-Powered Booking</div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 flex flex-col items-center">
+            <div class="text-xs tracking-widest mb-2 opacity-75">SCROLL TO EXPLORE</div>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="bg-white py-6 border-b">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-3 md:grid-cols-6 gap-8 items-center opacity-75">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png" alt="Vogue" class="h-6 mx-auto grayscale">
+            <img src="https://www.vectorlogo.zone/logos/allure/allure-ar21.svg" alt="Allure" class="h-8 mx-auto grayscale">
+            <div class="text-center text-sm font-medium">Featured in Harper's Bazaar</div>
+            <div class="text-center">•</div>
+            <div class="flex justify-center items-center gap-x-6 text-2xl">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+            <div class="text-emerald-600 font-semibold text-center">100% Vegan Products</div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <span class="px-4 py-1.5 bg-purple-100 text-purple-700 text-sm font-semibold rounded-3xl">SERVICES</span>
+                    <h2 class="heading-font text-5xl font-bold mt-4">Signature Experiences</h2>
+                </div>
+                <a href="#" class="hidden md:flex items-center gap-x-2 text-purple-600 hover:text-purple-700 font-medium">
+                    All services <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden group">
+                    <div class="h-72 bg-[url('https://picsum.photos/id/201/800/600')] bg-cover"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-2xl font-semibold">Signature Cut & Style</h3>
+                            <span class="font-mono text-xl">$145</span>
+                        </div>
+                        <p class="text-zinc-600 mb-6">Precision cut tailored to your face shape and lifestyle. Includes wash, style, and personalized haircare consultation.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <div class="flex items-center gap-x-1 text-emerald-600">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>90 min</span>
+                            </div>
+                            <button onclick="bookService(this)" 
+                                    class="px-6 py-2.5 bg-zinc-900 text-white text-sm rounded-2xl hover:bg-black transition">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden group">
+                    <div class="h-72 bg-[url('https://picsum.photos/id/1016/800/600')] bg-cover"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-2xl font-semibold">Balayage & Color</h3>
+                            <span class="font-mono text-xl">$225+</span>
+                        </div>
+                        <p class="text-zinc-600 mb-6">Hand-painted dimension and natural-looking highlights. Includes toner, gloss, and Olaplex treatment.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <div class="flex items-center gap-x-1 text-emerald-600">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>3 hrs</span>
+                            </div>
+                            <button onclick="bookService(this)" 
+                                    class="px-6 py-2.5 bg-zinc-900 text-white text-sm rounded-2xl hover:bg-black transition">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden group">
+                    <div class="h-72 bg-[url('https://picsum.photos/id/106/800/600')] bg-cover"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-2xl font-semibold">Keratin Smoothing</h3>
+                            <span class="font-mono text-xl">$320</span>
+                        </div>
+                        <p class="text-zinc-600 mb-6">Reduce frizz and add shine with our formaldehyde-free keratin treatment. Lasts up to 5 months.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <div class="flex items-center gap-x-1 text-emerald-600">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>2.5 hrs</span>
+                            </div>
+                            <button onclick="bookService(this)" 
+                                    class="px-6 py-2.5 bg-zinc-900 text-white text-sm rounded-2xl hover:bg-black transition">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STYLISTS -->
+    <section class="py-24 bg-zinc-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-purple-400 text-sm font-semibold">MEET THE TEAM</span>
+                <h2 class="heading-font text-5xl font-bold mt-3">Master Stylists</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden border-4 border-purple-500 mb-6">
+                        <img src="https://picsum.photos/id/64/400/400" alt="Elena Voss" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <h4 class="font-semibold text-xl">Elena Voss</h4>
+                    <p class="text-purple-400">Creative Director • 12+ years</p>
+                    <p class="text-sm mt-2 text-zinc-400">Specialist in editorial cuts & color</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden border-4 border-purple-500 mb-6">
+                        <img src="https://picsum.photos/id/201/400/400" alt="Marcus Lee" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <h4 class="font-semibold text-xl">Marcus Lee</h4>
+                    <p class="text-purple-400">Men's Grooming Expert</p>
+                    <p class="text-sm mt-2 text-zinc-400">Beard sculpting & modern fades</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden border-4 border-purple-500 mb-6">
+                        <img src="https://picsum.photos/id/1005/400/400" alt="Priya Sharma" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <h4 class="font-semibold text-xl">Priya Sharma</h4>
+                    <p class="text-purple-400">Color Alchemist</p>
+                    <p class="text-sm mt-2 text-zinc-400">Balayage & lived-in color</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden border-4 border-purple-500 mb-6">
+                        <img src="https://picsum.photos/id/669/400/400" alt="Jamal Wright" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <h4 class="font-semibold text-xl">Jamal Wright</h4>
+                    <p class="text-purple-400">Extension & Texture Specialist</p>
+                    <p class="text-sm mt-2 text-zinc-400">Natural curls & protective styles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY TEASER -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-baseline mb-10">
+                <h2 class="heading-font text-4xl font-bold">Transformations</h2>
+                <a href="#" class="text-purple-600 flex items-center gap-x-2 hover:gap-x-3 transition-all">
+                    Full Gallery <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://picsum.photos/id/1015/600/800" class="rounded-3xl aspect-[4/5] object-cover hover:scale-[1.02] transition" alt="Before & After">
+                <img src="https://picsum.photos/id/133/600/800" class="rounded-3xl aspect-[4/5] object-cover hover:scale-[1.02] transition" alt="Before & After">
+                <img src="https://picsum.photos/id/201/600/800" class="rounded-3xl aspect-[4/5] object-cover hover:scale-[1.02] transition" alt="Before & After">
+                <img src="https://picsum.photos/id/251/600/800" class="rounded-3xl aspect-[4/5] object-cover hover:scale-[1.02] transition" alt="Before & After">
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-24 bg-gradient-to-b from-zinc-50 to-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="italic text-3xl leading-snug mb-10">
+                "I've never felt more confident. The attention to detail here is unmatched. 
+                My hair has never looked or felt better!"
+            </div>
+            <div class="flex items-center justify-center gap-x-4">
+                <div class="w-12 h-12 bg-zinc-300 rounded-2xl"></div>
+                <div>
+                    <div class="font-semibold">Sarah Chen</div>
+                    <div class="text-sm text-zinc-500">Software Engineer • Verified Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING CTA -->
+    <div class="bg-zinc-900 text-white py-20">
+        <div class="max-w-2xl mx-auto text-center px-6">
+            <h2 class="heading-font text-5xl font-bold mb-6">Ready for your glow-up?</h2>
+            <p class="text-xl text-zinc-400 mb-10">Book with our AI assistant in under 60 seconds. Real-time availability.</p>
+            
+            <div class="max-w-md mx-auto bg-zinc-800 rounded-3xl p-2">
+                <div onclick="fakeBooking()" 
+                     class="bg-white text-zinc-900 py-6 rounded-3xl font-semibold text-xl cursor-pointer hover:bg-amber-100 active:scale-[0.98] transition">
+                    Find Your Perfect Slot →
+                </div>
+            </div>
+            
+            <div class="mt-8 text-xs text-zinc-500">Powered by drops.ai • Instant confirmation</div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-zinc-400 py-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+            <div>
+                <div class="flex items-center gap-x-3 text-white mb-6">
+                    <div class="w-8 h-8 bg-gradient-to-br from-pink-500 to-purple-600 rounded-2xl flex items-center justify-center text-xl font-bold">D</div>
+                    <span class="text-3xl font-semibold tracking-tight heading-font">drops.ai</span>
+                </div>
+                <p class="text-sm">Luxury haircare meets modern technology.</p>
+                <div class="mt-6 flex gap-x-6 text-xl">
+                    <i class="fa-brands fa-instagram hover:text-white cursor-pointer"></i>
+                    <i class="fa-brands fa-tiktok hover:text-white cursor-pointer"></i>
+                </div>
+            </div>
+            
+            <div>
+                <div class="uppercase text-xs tracking-widest mb-4">Visit Us</div>
+                <div class="space-y-3 text-sm">
+                    <div>123 Style Avenue</div>
+                    <div>Downtown District</div>
+                    <div>San Francisco, CA</div>
+                    <div class="pt-3">Open Tue–Sat 9am–7pm</div>
+                </div>
+            </div>
+            
+            <div>
+                <div class="uppercase text-xs tracking-widest mb-4">Contact</div>
+                <a href="tel:4155550198" class="block hover:text-white">(415) 555-0198</a>
+                <a href="mailto:hello@drops.ai" class="block hover:text-white">hello@drops.ai</a>
+            </div>
+            
+            <div>
+                <div class="uppercase text-xs tracking-widest mb-4">Quick Links</div>
+                <div class="space-y-3 text-sm">
+                    <a href="#" class="block hover:text-white">Gift Cards</a>
+                    <a href="#" class="block hover:text-white">Careers</a>
+                    <a href="#" class="block hover:text-white">Wholesale</a>
+                    <a href="#" class="block hover:text-white">Privacy</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center text-xs mt-20 opacity-50">
+            © 2026 drops.ai Hair Salon. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            alert("Mobile menu would open here in a full implementation.");
+        }
+        
+        function bookService(el) {
+            el.innerHTML = "Added to cart ✓";
+            el.style.backgroundColor = "#10b981";
+            setTimeout(() => {
+                alert("Appointment request sent! Our team will confirm shortly.");
+                el.innerHTML = "Book Now";
+                el.style.backgroundColor = "";
+            }, 1500);
+        }
+        
+        function fakeBooking() {
+            alert("🎉 Booking flow started! In a real site this would open the drops.ai calendar.");
+        }
+        
+        // Tailwind script already included via CDN
+        console.log("%cDrops.ai Hair Salon Landing Page Ready ✨", "color:#c026d3; font-family:monospace");
+    </script>
+</body>
+</html>
